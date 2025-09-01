@@ -33,6 +33,8 @@ npm run dev Or npm start
 </code></pre>
 
 <h2>📍 Live Demo</h2>
+<a href="https://sorting-visualizer-six-sigma.vercel.app/">click here</a>
+
 
 
 <h2>📄 License</h2>
